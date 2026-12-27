@@ -1022,7 +1022,7 @@ characters = {
 				allowed = { original_tag = POR }
 				available = {
 					if = {
-						limit = { has_focus_tree = r56_portuguese_focus }
+						limit = { has_focus_tree = portuguese_focus }
 						has_completed_focus = POR_continue_the_public_works_r56
 					}
 					NOT = { has_government = communism }
@@ -1062,7 +1062,7 @@ characters = {
 			allowed = { original_tag = POR }
 			available = {
 				if = {
-					limit = { has_focus_tree = r56_portuguese_focus }
+					limit = { has_focus_tree = portuguese_focus }
 					has_completed_focus = POR_restore_civil_liberties
 				}
 			}
@@ -1854,7 +1854,6 @@ characters = {
 			defense_skill = 3
 			planning_skill = 3
 			logistics_skill = 2
-			legacy_id = 1
 		}
 		name = POR_tasso_de_miranda_cabral
 		portraits = {

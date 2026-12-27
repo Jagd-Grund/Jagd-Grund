@@ -1059,7 +1059,7 @@ characters={
 		name = "Félix Gouin"
 		portraits={
 			army={
-				small=FRA_leon_blum
+				small=GFX_portrait_fra_leon_blum_small
 			}
 		}
 		advisor={
@@ -1087,7 +1087,7 @@ characters={
 		name = "Paul Faure"
 		portraits={
 			civilian={
-				small=FRA_paul_reynaud
+				small=GFX_portrait_FRA_paul_reynaud_small
 			}
 		}
 		advisor={
@@ -1957,7 +1957,7 @@ characters={
 		name = "Xavier Vallat"
 		portraits={
 			civilian={
-				small=FRA_gilbert_renault
+				small=GFX_idea_generic_political_advisor_europe_3
 			}
 		}
 		advisor={
@@ -1983,7 +1983,7 @@ characters={
 		name = "Philippe Henriot"
 		portraits={
 			civilian={
-				small=FRA_jacques_duclos
+				small=GFX_idea_advisor_FRA_jacques_duclos
 			}
 		}
 		advisor={
@@ -2008,7 +2008,7 @@ characters={
 		name = "Joseph Darnaud"
 		portraits={
 			civilian={
-				small=FRA_napoleon_vi
+				small=GFX_idea_generic_political_advisor_europe_5
 			}
 		}
 		advisor={
@@ -2150,7 +2150,7 @@ characters={
 		name = "Maurice Gauche"
 		portraits={
 			army={
-				small=FRA_georges_catroux
+				small=GFX_portrait_FRA_georges_catroux_small
 			}
 		}
 		advisor={
@@ -2233,7 +2233,7 @@ characters={
 		name="Victor-Henri Schweisguth"
 		portraits={
 			army={
-				small=""
+				small=GFX_idea_generic_army_europe_3
 			}
 			army={
 				large="gfx/leaders/FRA/r56_portrait_FRA_Victor_Henri_Schweisguth.dds"
@@ -2376,7 +2376,7 @@ characters={
 		name="Gaston Billotte"
 		portraits={
 			army={
-				small=""
+				small=GFX_idea_generic_army_europe_3
 			}
 			army={
 				large="gfx/leaders/FRA/r56_portrait_FRA_Gaston_Billotte.dds"
@@ -2597,7 +2597,7 @@ characters={
 		name="Félix Éboué"
 		portraits={
 			civilian={
-				small=FRA_generic_1
+				small=GFX_idea_generic_political_advisor_europe_2
 			}
 		}
 		advisor={

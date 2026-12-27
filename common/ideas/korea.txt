@@ -1106,7 +1106,7 @@ ideas = {
 				nuclear = 0.15
 			}
 			
-			traits = { nuclear_physics_concern }
+			traits = { industrial_concern }
 		}
 	}
 	
@@ -1153,7 +1153,7 @@ ideas = {
 				air_equipment = 0.1
 			}
 			
-			traits = { cheap_fighter_manufacturer }
+			traits = { light_aircraft_manufacturer }
 		}
 		
 		KOR_hanjin_air = {
@@ -1215,7 +1215,7 @@ ideas = {
 				rocketry = 0.1
 			}
 			
-			traits = { jet_aircraft_manufacturer }
+			traits = { aircraft_manufacturer }
 		}
 		
 		KOR_seventh = {

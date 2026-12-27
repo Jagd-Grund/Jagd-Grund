@@ -2,7 +2,7 @@ POR_towards_a_greater_portugal = {
 	icon = generic_formable_nations
 	priority = 2000
 	allowed = { original_tag = POR }
-	visible = { has_focus_tree = r56_portuguese_focus }
+	visible = { has_focus_tree = portuguese_focus }
 }
 
 POR_deus_patria_e_familia = {	
@@ -16,7 +16,7 @@ POR_our_path_to_economic_development = {
 	icon = generic_industry
 	priority = 1998
 	allowed = { original_tag = POR }
-	visible = { has_focus_tree = r56_portuguese_focus }
+	visible = { has_focus_tree = portuguese_focus }
 }
 
 POR_together_against_salazar = {	

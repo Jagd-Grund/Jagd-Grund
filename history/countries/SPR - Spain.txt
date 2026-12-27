@@ -25,7 +25,10 @@ recruit_character = SPR_jose_miaja
 recruit_character = SPA_juan_yague_r56					#split off from SPA_juan_yague for seperate roles, is instanced for portraits
 recruit_character = SPR_vicente_rojo_lluch
 recruit_character = SPR_miguel_buiza_fernandez_palacios	#r56-tree exclusive advisor role, instanced for portraits
-recruit_character = SPR_luis_gonzalez_de_ubieta_r56		#split off from SPA_luis_gonzalez_de_ubieta for seperate roles, is instanced for portraits
+if = {
+	limit = { NOT = { has_dlc = "La Resistance" } }
+	recruit_character = SPR_luis_gonzalez_de_ubieta_r56
+}
 recruit_character = SPA_agustin_munoz_grandes
 recruit_character = SPR_ignacio_hidalgo_de_cisneros
 recruit_character = SPR_andres_garcia_la_calle

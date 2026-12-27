@@ -3710,7 +3710,7 @@ ABDA_corps_expeditionnaire_spirit = {
 			research_bonus = {
 				armor = 0.10
 			}
-			traits = { tank_producer_mass }
+			traits = { tank_manufacturer }
 		}
 		
 		dietrich = { #MOD
@@ -3725,7 +3725,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				NOT = { has_country_flag = dietrich_nat }
 			}
 			cost = 150
-			traits = { tank_producer_quality }
+			traits = { tank_manufacturer }
 		}
 		
 		berliet = { #MOD
@@ -3740,7 +3740,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				NOT = { has_country_flag = berliet_nat }
 			}
 			cost = 150
-			traits = { small_tank_producer_defense_2 }
+			traits = { infantry_tank_manufacturer }
 		}
 		
 		delaunay = { #MOD
@@ -3755,7 +3755,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				NOT = { has_country_flag = delaunay_nat }
 			}
 			cost = 150
-			traits = { medium_tank_producer_defense_2 }
+			traits = { medium_tank_manufacturer }
 		}
 		
 	}
@@ -3870,7 +3870,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				artillery = 0.075
 			}			
 			cost = 150		
-			traits = { artillery_producer_defense_2 }
+			traits = { artillery_manufacturer }
 		}
 		
 		bouton = { #MOD
@@ -3885,7 +3885,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				motorized_equipment = 0.075
 			}			
 			cost = 150			
-			traits = { motorised_equipment_producer_quality }
+			traits = { motorized_equipment_manufacturer }
 		}
 	}
 	
@@ -3903,7 +3903,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				air_equipment = 0.15
 			}
 			cost = 75
-			traits = { fighter_producer_mass_2 }
+			traits = { light_aircraft_manufacturer }
 		}
 		
 		morane_saulnier = {
@@ -3983,7 +3983,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				jet_technology = 0.10
 			}
 			cost = 150
-			traits = { jet_concern }
+			traits = { industrial_concern }
 		}
 		
 		fouga = { #MOD
@@ -3997,7 +3997,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				air_equipment = 0.15
 			}
 			cost = 150	
-			traits = { medium_aircraft_manufacturer_2 }
+			traits = { medium_aircraft_manufacturer }
 		}
 		
 		dewoitine = { #MOD
@@ -4015,7 +4015,7 @@ ABDA_corps_expeditionnaire_spirit = {
 				air_equipment = 0.15
 			}
 			cost = 150	
-			traits = { heavy_aircraft_manufacturer_2 }
+			traits = { heavy_aircraft_manufacturer }
 		}
 		
 	
@@ -4082,7 +4082,7 @@ SNCAC = {
 				naval_equipment = 0.10
 			}
 			cost = 75
-			traits = { small_ship_producer_mass_1 }	#trait used to apply to all types but was deleted, guessing they didnt build capital ships since I cant find info on them, but feel free to restore the general trait if desired
+			traits = { naval_manufacturer }	#trait used to apply to all types but was deleted, guessing they didnt build capital ships since I cant find info on them, but feel free to restore the general trait if desired
 		}
 		
 		loire = { #MOD	
@@ -4226,7 +4226,7 @@ SNCAC = {
 			research_bonus = {
 				industry = 0.075
 			}			
-			traits = { construction_concern }
+			traits = { industrial_concern }
 			modifier = {
 				production_speed_arms_factory_factor = 0.07
 				production_speed_industrial_complex_factor = 0.07
@@ -4243,7 +4243,7 @@ SNCAC = {
 			research_bonus = {
 				industry = 0.075
 			}			
-			traits = { construction_concern }
+			traits = { industrial_concern }
 			modifier = {
 				production_speed_infrastructure_factor = 0.1
 				production_speed_synthetic_refinery_factor = 0.05
@@ -4258,7 +4258,7 @@ SNCAC = {
 			available = {
 				NOT = { has_country_flag = bull_nat }
 			}
-			traits = { construction_concern }
+			traits = { industrial_concern }
 			research_bonus = {
 				electronics = 0.10
 			}

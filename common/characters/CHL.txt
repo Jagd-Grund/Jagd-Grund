@@ -233,7 +233,7 @@ characters = {
 		}
 	}
 
-	CHL_jorge_gonzales_von_marees = {
+	CHL_jorge_gonzález_von_marées = {
 		instance = {
 			allowed = { 
 				has_dlc = "Trial of Allegiance"
@@ -256,7 +256,7 @@ characters = {
 			}
 			advisor = {
 				slot = political_advisor
-				idea_token = CHL_jorge_gonzales_von_marees
+				idea_token = CHL_jorge_gonzález_von_marées
 
 				allowed = {
 					original_tag = CHL
@@ -278,7 +278,7 @@ characters = {
 					NOT = {
 						has_country_leader = {
 							ruling_only = yes
-							character = CHL_jorge_gonzales_von_marees
+							character = CHL_jorge_gonzález_von_marées
 						}
 					}
 				}
@@ -314,7 +314,7 @@ characters = {
 					has_dlc = "Trial of Allegiance"
 				}
 			}
-			name = CHL_jorge_gonzales_von_marees
+			name = CHL_jorge_gonzález_von_marées
 			portraits = {
 				civilian = {
 					large = "gfx/leaders/CHL/r56_Portrait_CHL_Jorge_Von_Marees.dds"			

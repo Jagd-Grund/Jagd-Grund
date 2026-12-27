@@ -4719,27 +4719,15 @@ focus = {
 			factor = 1
 		}
 		completion_reward = {
-			if = {
-				limit = {
-					GER = {
-						exists = yes
-						has_government = democratic
-					}
-				}
-				add_timed_idea = { idea = GER_marshall_plan_idea days = 720 }
-			}
-			if = {
-				limit = {
-					WGR = {
-						exists = yes
-						has_government = democratic
-					}
-				}
-				add_timed_idea = { idea = GER_marshall_plan_idea days = 720 }
-			}
 			every_other_country = {
 				limit = {
-					is_in_faction_with = USA
+					OR = {
+						is_in_faction_with = USA
+						AND = {
+							OR = { tag = GER tag = WGR }
+							has_government = democratic
+						}
+					}
 				}
 				add_timed_idea = { idea = GER_marshall_plan_idea days = 720 }
 			}

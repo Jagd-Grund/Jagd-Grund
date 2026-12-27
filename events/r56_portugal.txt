@@ -1584,7 +1584,7 @@ country_event = {
 					original_tag = POR
 					has_government = neutrality
 				}
-				load_focus_tree = { tree = r56_portuguese_focus keep_completed = no }
+				load_focus_tree = { tree = portuguese_focus keep_completed = no }
 				unlock_national_focus = POR_continue_salazars_policies
 				unlock_national_focus = POR_extend_PVDE_security_duties
 				unlock_national_focus = POR_complete_the_military_restructuring
@@ -2195,7 +2195,7 @@ country_event = {
 					original_tag = POR
 					has_government = neutrality
 				}
-				load_focus_tree = { tree = r56_portuguese_focus keep_completed = no }
+				load_focus_tree = { tree = portuguese_focus keep_completed = no }
 				unlock_national_focus = POR_continue_salazars_policies
 				unlock_national_focus = POR_extend_PVDE_security_duties
 				unlock_national_focus = POR_complete_the_military_restructuring

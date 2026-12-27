@@ -1054,7 +1054,7 @@ idea_VEN_defensive_posture = {
 				armor = 0.15
 			}
 
-			traits = { blank_tank_manufacturer }
+			traits = { tank_manufacturer }
 
 			equipment_bonus = {
 				amphibious_tank_chassis = {

@@ -1,0 +1,34 @@
+last_date = 1936.2.15
+
+tests = {
+	jg_starting_tech_missing = {
+		success = {
+			MON = {
+				has_tech = basic_train
+				has_tech = tech_trucks
+				has_tech = infantry_weapons1
+				has_tech = gw_artillery
+				amount_research_slots > 2
+			}
+		}
+		fail = { date > 1936.1.4 }
+	}
+	jg_man_commander_missing = {
+		success = { MAN = { has_character = MAN_urzhin_garmaev } }
+		fail = { date > 1936.1.4 }
+	}
+	jg_focus_tree_mismatch = {
+		success = {
+			SAF = { has_focus_tree = south_african_focus }
+			POR = { has_focus_tree = portuguese_focus }
+		}
+		fail = { date > 1936.1.4 }
+	}
+	jg_unexpected_special_forces_penalty = {
+		success = { date > 1936.2.1 }
+		fail = {
+			has_game_rule = { rule = special_forces_limit option = SPECIAL_FORCES_CAP_UNLIMITED }
+			GER = { has_country_flag = special_forces_penalized_flag }
+		}
+	}
+}

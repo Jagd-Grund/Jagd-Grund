@@ -206,11 +206,14 @@ characters={
 					air_warfare_theorist
 				}
 		}
-# TODO[ PORTRAIT LARGE ]: Missing large portrait please check!
-		name="Ulanhu"
-		portraits={
-			army={
-				small="GFX_idea_generic_air_asia_2"
+		name = "Ulanhu"
+		portraits = {
+			army = {
+				small = GFX_idea_generic_air_asia_2
+				large = "gfx/leaders/MON/Portrait_Ulanhu.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/MON/Portrait_Ulanhu.dds"
 			}
 		}
 	}

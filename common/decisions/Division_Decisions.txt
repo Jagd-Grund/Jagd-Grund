@@ -1,7 +1,7 @@
 military_of_peace_category = {
 	
 	
-	40w_inf = {
+	jg_40w_inf = {
 
 		icon = GFX_decision_generic_military
 		cost = 0
@@ -12,13 +12,7 @@ military_of_peace_category = {
 			factor = -100
 		}
 
-		visible = {
-			always = yes
-		}
-		
-		available = {
-			is_ai = no
-		}
+		visible = { is_ai = no }
 
 		complete_effect = {
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
@@ -60,7 +54,7 @@ military_of_peace_category = {
 		}
 	}
 
-	20w_inf = {
+	jg_20w_inf = {
 
 		icon = GFX_decision_generic_reorganize_irregulars
 		cost = 0
@@ -71,13 +65,7 @@ military_of_peace_category = {
 			factor = -100
 		}
 
-		visible = {
-			always = yes
-		}
-		
-		available = {
-			is_ai = no
-		}
+		visible = { is_ai = no }
 
 		complete_effect = {
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
@@ -108,7 +96,7 @@ military_of_peace_category = {
 		}
 	}
 
-	40w_medium_tank = {
+	jg_40w_medium_tank = {
 
 		icon = GFX_decision_generic_tank
 		cost = 0
@@ -119,13 +107,7 @@ military_of_peace_category = {
 			factor = -100
 		}
 
-		visible = {
-			always = yes
-		}
-		
-		available = {
-			is_ai = no
-		}
+		visible = { is_ai = no }
 
 		complete_effect = {
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
@@ -162,7 +144,7 @@ military_of_peace_category = {
 
 		}
 	}
-	40w_heavy_tank = {
+	jg_40w_heavy_tank = {
 
 		icon = GFX_decision_generic_tank
 		cost = 0
@@ -173,13 +155,7 @@ military_of_peace_category = {
 			factor = -100
 		}
 
-		visible = {
-			always = yes
-		}
-		
-		available = {
-			is_ai = no
-		}
+		visible = { is_ai = no }
 
 		complete_effect = {
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
@@ -216,7 +192,7 @@ military_of_peace_category = {
 
 		}
 	}
-	40w_light_tank = {
+	jg_40w_light_tank = {
 
 		icon = GFX_decision_generic_tank
 		cost = 0
@@ -227,13 +203,7 @@ military_of_peace_category = {
 			factor = -100
 		}
 
-		visible = {
-			always = yes
-		}
-		
-		available = {
-			is_ai = no
-		}
+		visible = { is_ai = no }
 
 		complete_effect = {
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
@@ -270,7 +240,7 @@ military_of_peace_category = {
 
 		}
 	}
-	50w_Garrison = {
+	jg_50w_Garrison = {
 
 		icon = GFX_decision_generic_cavalry
 		cost = 0
@@ -281,13 +251,7 @@ military_of_peace_category = {
 			factor = -100
 		}
 
-		visible = {
-			always = yes
-		}
-		
-		available = {
-			is_ai = no
-		}
+		visible = { is_ai = no }
 
 		complete_effect = {
 			custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE

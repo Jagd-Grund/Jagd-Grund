@@ -3761,7 +3761,7 @@ ENG_evacuated_colonial_assets = {
 				naval_equipment = 0.15
 			}
 			
-			traits = { landing_craft_manufacturer }
+			traits = { naval_manufacturer }
 			
 			modifier = {
 				#invasion_preparation = -0.1
@@ -3863,7 +3863,7 @@ ENG_evacuated_colonial_assets = {
 				air_equipment = 0.15
 			}
 			
-			traits = { cheap_medium_aircraft_manufacturer }
+			traits = { medium_aircraft_manufacturer }
 			
 			modifier = {
 			}
@@ -3924,7 +3924,7 @@ ENG_evacuated_colonial_assets = {
 				air_equipment = 0.15
 			}
 			
-			traits = { efficient_bomber_manufacturer }
+			traits = { heavy_aircraft_manufacturer }
 			
 			equipment_bonus = {
 
@@ -3949,7 +3949,7 @@ ENG_evacuated_colonial_assets = {
 				air_equipment = 0.15
 			}
 			
-			traits = { flying_ship_manufacturer }
+			traits = { naval_aircraft_manufacturer }
 		}
 		ENG_general_aircraft_limited = {
 			
@@ -3967,7 +3967,7 @@ ENG_evacuated_colonial_assets = {
 				air_equipment = 0.15
 			}
 			
-			traits = { glider_manufacturer }
+			traits = { aircraft_manufacturer }
 			
 			modifier = {
 				paradrop_organization_factor = 0.1
@@ -3995,7 +3995,7 @@ ENG_evacuated_colonial_assets = {
 				jet_technology = 0.15
 			}
 			
-			traits = { jet_aircraft_manufacturer }
+			traits = { aircraft_manufacturer }
 			
 			ai_will_do = {
 				factor = 2
