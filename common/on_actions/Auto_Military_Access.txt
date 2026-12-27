@@ -2,27 +2,18 @@ on_actions = {
 	on_send_volunteers = {
 		effect = {
 			if = {
-				limit = {
-					ROOT = {
-						not = {
-							has_military_access_to = FROM
-						}
-					}
-				}
-				ROOT = {
-					set_country_flag = Automatical_access_volunteer_sender
-				}
+				limit = { NOT = { has_military_access_to = FROM } }
 				FROM = {
 					give_military_access = ROOT
-				}
-				FROM = {
+					set_country_flag = jg_volunteer_access@ROOT
 					set_country_flag = Automatical_access_volunteer_recipient
 				}
 			}
 		}
 	}
+
 	on_weekly = {
-		effect  = {
+		effect = {
 			if = {
 				limit = {
 					is_ai = yes
@@ -31,21 +22,33 @@ on_actions = {
 						days > 20
 					}
 				}
+				# Only keep scanning while an automatic grant is still in use.
+				set_temp_variable = { jg_active_grants = 0 }
 				every_other_country = {
-					limit = {
-						has_country_flag = Automatical_access_volunteer_sender
-						PREV = {
-							has_volunteers_amount_from = {
-								tag = PREV
-								count < 1
+					limit = { PREV = { has_country_flag = jg_volunteer_access@PREV } }
+					PREV = {
+						if = {
+							limit = { has_volunteers_amount_from = { tag = PREV count > 0 } }
+							set_temp_variable = { jg_active_grants = 1 }
+						}
+						else = {
+							clr_country_flag = jg_volunteer_access@PREV
+							PREV = {
+								if = {
+									limit = { has_military_access_to = PREV }
+									diplomatic_relation = {
+										country = PREV
+										relation = military_access
+										active = no
+									}
+								}
 							}
 						}
 					}
-					diplomatic_relation = {
-						country = PREV
-						relation = military_access
-						active = no
-					}
+				}
+				if = {
+					limit = { check_variable = { jg_active_grants = 0 } }
+					clr_country_flag = Automatical_access_volunteer_recipient
 				}
 			}
 		}

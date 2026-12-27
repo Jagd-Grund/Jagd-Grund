@@ -769,7 +769,7 @@ focus_tree = {
 	}
 
 	focus = {
-		id = HOL_continue_the_war_in_batavia
+		id = HOL_continue_the_war_in_batavia_taog
 		prerequisite = { focus = HOL_sumatra }
 		prerequisite = { focus = HOL_borneo_and_the_grote_oost }
 		prerequisite = { focus = HOL_curtail_colonial_autonomy }
@@ -824,11 +824,11 @@ focus_tree = {
 		available = {
 			has_full_control_of_state = 335
 		}
-		prerequisite = { focus = HOL_continue_the_war_in_batavia }
+		prerequisite = { focus = HOL_continue_the_war_in_batavia_taog }
 		icon = GFX_focus_generic_industry_3
 		x = -1
 		y = 1
-		relative_position_id = HOL_continue_the_war_in_batavia
+		relative_position_id = HOL_continue_the_war_in_batavia_taog
 		cost = 10
 
 		available_if_capitulated = yes
@@ -863,11 +863,11 @@ focus_tree = {
 
 	focus = {
 		id = HOL_expand_the_colonial_army
-		prerequisite = { focus = HOL_continue_the_war_in_batavia }
+		prerequisite = { focus = HOL_continue_the_war_in_batavia_taog }
 		icon = GFX_focus_generic_military_academy
 		x = 1
 		y = 1
-		relative_position_id = HOL_continue_the_war_in_batavia
+		relative_position_id = HOL_continue_the_war_in_batavia_taog
 		cost = 10
 
 		available_if_capitulated = yes

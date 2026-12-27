@@ -6,7 +6,7 @@
  east_wall_TT:0 "Add §Y12 Land Forts§! on Japanese border.\n"
  capital_fort_TT:0 "Add §Y12 Land Forts§! around capital.\n"
  soviets_no_more_tt:0 "USSR ceased to exist\n"
- ulanhu_tt:0 "Ulanhu and his troops arrives at the capital\n"
+ ulanhu_tt:0 "Ulanhu arrives in the capital with one cavalry division."
  same_ieology_with_tuva_tt:0 "Same non-communist ideology with Tuva"
  soviet_allowance_tt:0 "USSR doesn't prevent our expansion"
 
@@ -16,7 +16,7 @@
  transfered:0 "Ceded lands"
  
  MON_restore_monarchy_tt:0 "Restore theocratic monarchy\n"
- spawn_whites:0 "Form §Y infanttry division§! of White immigrants\n"
+ spawn_whites:0 "Form one infantry division of White Russian volunteers."
  neutrality_drift:0 "Daily Non-Aligned Support"
  
  pillar_of_nation:0 "Pillar of Nation"

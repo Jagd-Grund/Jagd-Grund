@@ -2245,7 +2245,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				armor = 0.15
 			}
 			
-			traits = { tank_manufacturer2 }
+			traits = { tank_manufacturer }
 			
 			equipment_bonus = {
 				armored_car_equipment = {
@@ -2278,7 +2278,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				armor = 0.15
 			}
 			
-			traits = { tank_manufacturer2 }
+			traits = { tank_manufacturer }
 			
 			equipment_bonus = {
 				light_tank_destroyer_chassis = {
@@ -2344,7 +2344,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				armor = 0.15
 			}
 			
-			traits = { converted_train_manufacturer }
+			traits = { industrial_concern }
 		}			
 	}
 	
@@ -2542,7 +2542,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				jet_technology = 0.15
 			}
 			
-			traits = { jet_aircraft_manufacturer }	#TODO, make different from north american # I can do that... -Waffle
+			traits = { aircraft_manufacturer }	#TODO, make different from north american # I can do that... -Waffle
 			
 			modifier = {
 			}
@@ -2622,7 +2622,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				air_equipment = 0.15
 			}
 			
-			traits = { flying_ship_manufacturer } #TODO remove? #No paradox, it matters.
+			traits = { naval_aircraft_manufacturer } #TODO remove? #No paradox, it matters.
 			
 			modifier = {
 			}
@@ -2657,7 +2657,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				air_equipment = 0.15
 			}
 			
-			traits = { cheap_fighter_manufacturer }
+			traits = { light_aircraft_manufacturer }
 			
 			modifier = {
 			}
@@ -2684,7 +2684,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				air_equipment = 0.15
 			}
 			
-			traits = { glider_manufacturer }
+			traits = { aircraft_manufacturer }
 			
 			ai_will_do = {
 				factor = 0
@@ -2781,7 +2781,7 @@ ABDA_maintain_strategic_flexibility_spirit = {
 				#}
 			}
 			
-			traits = { r56_train_manufacturer }
+			traits = { industrial_concern }
 			
 			modifier = {
 			}

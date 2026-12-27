@@ -1,0 +1,17 @@
+division_template = {
+	name = "Ulanhu Expedition"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+	}
+}
+units = {
+	division = {
+		name = "Ulanhu Expedition"
+		location = 4801
+		division_template = "Ulanhu Expedition"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.5
+	}
+}

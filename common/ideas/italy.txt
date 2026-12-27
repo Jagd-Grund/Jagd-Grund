@@ -3522,7 +3522,7 @@ umberto_idea = {
 				armor = 0.15
 			}
 			
-			traits = { small_tank_producer_mass_2 }
+			traits = { fast_tank_manufacturer }
 		}
 
 		ITA_fiat_improved = { #NORTH
@@ -3966,7 +3966,7 @@ umberto_idea = {
 				air_equipment = 0.15
 			}
 			
-			traits = { medium_aircraft_manufacturer_2 }
+			traits = { medium_aircraft_manufacturer }
 		}
 
 		ITA_savoia_marchetti_improved = { #NORTH

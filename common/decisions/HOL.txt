@@ -2123,7 +2123,7 @@ political_actions = {
 
 		available = {
 			has_capitulated = yes
-			has_completed_focus = HOL_continue_the_war_in_batavia
+			has_completed_focus = HOL_continue_the_war_in_batavia_taog
 			OR = {
 				has_government = democratic
 				has_government = fascism

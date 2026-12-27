@@ -1,4 +1,9 @@
 ﻿capital = 1076
+if = {
+	limit = { has_dlc = "Thunder at Our Gates" }
+	recruit_character = SIA_phraya_songsuradet
+	recruit_character = SIA_adul_aduldejajaras
+}
 recruit_character = SIA_major_generico
 recruit_character = SIA_el_generico
 oob = "SIA_1936"

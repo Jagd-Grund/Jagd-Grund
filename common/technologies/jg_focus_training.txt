@@ -1,0 +1,40 @@
+technologies = {
+	CUB_amphibious_training = {
+		research_cost = 1
+		allow = { always = no }
+		infantry = {
+			amphibious = { attack = 0.10 defence = 0.05 }
+			river = { movement = 0.10 attack = 0.05 }
+		}
+		cavalry = {
+			amphibious = { attack = 0.10 defence = 0.05 }
+			river = { movement = 0.10 attack = 0.05 }
+		}
+		marine = {
+			amphibious = { attack = 0.05 defence = 0.05 }
+			river = { movement = 0.05 attack = 0.05 }
+		}
+	}
+	HON_jungle_motor = {
+		research_cost = 1
+		allow = { always = no }
+		motorized = {
+			jungle = { attack = 0.05 movement = 0.10 }
+		}
+		mechanized = {
+			jungle = { attack = 0.05 movement = 0.10 }
+		}
+		light_armor = {
+			jungle = { attack = 0.05 movement = 0.10 }
+		}
+		medium_armor = {
+			jungle = { attack = 0.05 movement = 0.10 }
+		}
+		heavy_armor = {
+			jungle = { attack = 0.05 movement = 0.10 }
+		}
+		modern_armor = {
+			jungle = { attack = 0.05 movement = 0.10 }
+		}
+	}
+}

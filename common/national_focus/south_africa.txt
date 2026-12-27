@@ -1,6 +1,6 @@
 
 focus_tree = {
-    id = r56_south_africa_focus
+    id = south_african_focus
 
     country = {
         factor = 0

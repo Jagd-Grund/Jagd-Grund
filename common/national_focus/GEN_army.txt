@@ -440,7 +440,7 @@ shared_focus = {
 			bonus = 1
 			category = infantry_weapons
 		}
-		unlock_decision_category_tooltip = GEN_Army_Modernization
+
 	}
 	search_filters = {	FOCUS_FILTER_POLITICAL }
 }
@@ -471,7 +471,7 @@ shared_focus = {
 			bonus = 1
 			category = armor
 		}
-		unlock_decision_category_tooltip = GEN_Support_the_Tank_Industry
+
 	}
 	search_filters = {	FOCUS_FILTER_ARMY_XP }
 }
@@ -655,9 +655,6 @@ shared_focus = {
 	}
 
 	completion_reward = {
-		set_technology = {
-			r56_anti_tank_kit = 2
-		}	
 		add_tech_bonus = {
 			name = SAU_army_infantry
 			uses = 1

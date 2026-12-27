@@ -424,24 +424,22 @@ focus_tree = {
 					custom_effect_tooltip = ulanhu_tt
 					army_experience = 5
 					hidden_effect = {
-							create_corps_commander = {
-									name = "Ulanhu"
-									portrait_path = "gfx/leaders/MON/Portrait_Ulanhu.dds"
-									traits = {
-
-}
+							MON_ulanhu = {
+								add_corps_commander_role = {
 									skill = 1
+									attack_skill = 1
+									defense_skill = 1
+									planning_skill = 1
+									logistics_skill = 1
 								}
-							create_country_leader = {
-									name = "Ulanhu"
-									desc = "POLITICS_ULANHU_DESC"
-									picture = "Portrait_Ulanhu.dds"
-									expire = "1988.1.1"
-									ideology = leninism
-									traits = {
-
-}
+								add_country_leader_role = {
+									promote_leader = yes
+									country_leader = {
+										ideology = leninism
+										expire = "1988.1.1"
+									}
 								}
+							}
 							load_oob = "MON_Ulanhu"
 						}
 				}

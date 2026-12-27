@@ -1253,7 +1253,7 @@ characters={
 		name="Naval Council"
 		portraits={
 			army={
-				small="PAL_generic_navy_2"
+				small="GFX_idea_generic_navy_asia_2"
 			}
 		}
 	}

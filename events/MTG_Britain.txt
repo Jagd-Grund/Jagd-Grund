@@ -8628,7 +8628,7 @@ country_event = {
 					}
 				}
 				FROM = {
-					load_focus_tree = { tree = r56_south_africa_focus keep_completed = yes }
+					load_focus_tree = { tree = south_african_focus keep_completed = yes }
 					SAF_enforce_loyalty = yes
 				}
 			}

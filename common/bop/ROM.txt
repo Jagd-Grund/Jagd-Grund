@@ -7,8 +7,8 @@ ROM_balance_of_power = {
 
 	range = {
 		id = ROM_balanced
-		min = 0
-		max = 0
+		min = -0.11
+		max = 0.11
 	}
 
 #### WELFARE ####

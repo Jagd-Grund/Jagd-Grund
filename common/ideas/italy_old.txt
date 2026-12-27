@@ -31,7 +31,7 @@ ideas = {
 			
 			removal_cost = -1
 			
-			traits = { soldier_king }
+			traits = { the_soldier_king }
 		}
 		umberto = {
 				
@@ -1314,7 +1314,7 @@ ideas = {
 		designer = yes
 		giannini = {
 			allowed = { original_tag = ITA }
-			traits = { small_tank_producer_offense_0 }
+			traits = { fast_tank_manufacturer }
 			research_bonus = {armor = 0.15}
 			ai_will_do = {factor = 1}
 		}
@@ -1324,7 +1324,7 @@ ideas = {
 			equipment_bonus = {
 				armor = { reliability = 0.05 }
 			}
-			traits = { ansaldo_tank_manufacturer }
+			traits = { tank_manufacturer }
 		}
 
 	}
@@ -1462,7 +1462,7 @@ ideas = {
 		fratelli_nardi = {
 			allowed = { original_tag = ITA }
 			research_bonus = {air_equipment = 0.15}
-			traits = { fighter_producer_mass_1 }
+			traits = { light_aircraft_manufacturer }
 			ai_will_do = {factor = 1}
 		}
 		ITA_aeronautica_lombarda = { # made some gliders
@@ -1480,7 +1480,7 @@ ideas = {
 				has_tech = paratroopers
 				has_completed_focus = ITA_fanti_dell_aria
 			}			
-			traits = { glider_manufacturer }
+			traits = { aircraft_manufacturer }
 			
 			modifier = {
 				paradrop_organization_factor = 0.1
@@ -1598,7 +1598,7 @@ ideas = {
 		ansaldo = {		
 			allowed = {original_tag = ITA}
 			research_bonus = {naval_equipment = 0.15}
-			traits = { ansaldo_navy_manufacturer }
+			traits = { naval_manufacturer }
 			ai_will_do = {factor = 1}
 		}
 	}

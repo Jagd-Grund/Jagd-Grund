@@ -1003,26 +1003,6 @@ materiel_manufacturer = {
 		}
 	}			
 
-# --- added from vanilla 1.20 ---
-SWI_berna = {
-
-		picture = GFX_idea_SWI_berna
-		
-		allowed = { always = no }
-
-		visible = {
-			NOT = { has_completed_focus = SWI_swiss_armored_divisions }
-		}
-		
-		research_bonus = {
-			motorized_equipment = 0.15
-		}
-		
-		traits = { motorized_equipment_manufacturer }
-		
-		modifier = {
-		}
-	}
 }
 
 # industrial_concern = {	#mostly making trucks the road to 56 role makes more sense

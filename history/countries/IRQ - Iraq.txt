@@ -198,7 +198,10 @@ IF = {
 	set_variable = { IRQ_production_speed_coastal_bunker_factor = 0 }
 
 	IF = {
-		limit = { has_dlc = "Arms Against Tyranny" }
+		limit = {
+			has_dlc = "Arms Against Tyranny"
+			NOT = { has_market_access_with = ENG }
+		}
 		give_market_access = ENG
 	}
 

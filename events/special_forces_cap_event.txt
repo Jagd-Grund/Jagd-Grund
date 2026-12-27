@@ -2,8 +2,8 @@ add_namespace = my_mod
 
 country_event = {
     id = my_mod.1
-    title = "Special Forces Over Cap!"
-    desc = "Our military has exceeded the allowed number of special forces. We are suffering penalties due to overburdened logistics and training inefficiencies."
+    title = jg_sf_exceeded_title
+    desc = jg_sf_exceeded_desc
     picture = GFX_report_major_battle
     
     is_triggered_only = yes
@@ -11,18 +11,17 @@ country_event = {
     immediate = {
         add_ideas = special_forces_over_50_cap      
         set_country_flag = special_forces_penalized_flag
-        log = "Event 1: Special Forces Over Cap Triggered"
     }
 
     option = {
-        name = "We must fix this!"
+        name = jg_sf_exceeded_option
     }
 }
 
 country_event = {
     id = my_mod.2
-    title = "Special Forces Below Cap"
-    desc = "Our special forces are now within acceptable limits, and the penalties have been lifted."
+    title = jg_sf_restored_title
+    desc = jg_sf_restored_desc
     picture = GFX_report_major_battle
 
     is_triggered_only = yes
@@ -33,6 +32,6 @@ country_event = {
     }
 
     option = {
-        name = "Good!"
+        name = jg_sf_restored_option
     }
 }

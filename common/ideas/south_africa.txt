@@ -1313,7 +1313,7 @@ ideas = {
 					build_cost_ic = -0.1
 				}		 
 		    }
-		   traits = { naval_industrial_concern }			
+		   traits = { industrial_concern }
 		}
 		SAF_bpi = {
 

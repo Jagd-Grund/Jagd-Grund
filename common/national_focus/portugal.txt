@@ -1,5 +1,5 @@
 focus_tree = {
-	id = r56_portuguese_focus
+	id = portuguese_focus
 	country = {
 		factor = 0
 		modifier = {

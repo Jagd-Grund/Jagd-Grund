@@ -185,8 +185,13 @@ country_event = {
 				set_war_support = 0.8
 
 				ROOT = {
-					SPR_luis_gonzalez_de_ubieta_r56 = {
-						set_nationality = PREV.PREV
+					if = {
+						limit = { has_character = SPR_luis_gonzalez_de_ubieta_r56 }
+						SPR_luis_gonzalez_de_ubieta_r56 = { set_nationality = PREV.PREV }
+					}
+					else_if = {
+						limit = { has_character = SPR_luis_gonzalez_de_ubieta }
+						SPR_luis_gonzalez_de_ubieta = { set_nationality = PREV.PREV }
 					}
 					SPR_miguel_buiza_fernandez_palacios = {
 						set_nationality = PREV.PREV
